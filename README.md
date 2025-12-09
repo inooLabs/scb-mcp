@@ -28,7 +28,7 @@ docker build -t scb-mcp .
 docker run -p 8000:8000 scb-mcp
 ```
 
-Or with docker-compose:
+Or with docker-compose: 
 
 ```bash
 docker-compose up
